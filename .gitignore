@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+
+# Database file — contains real user data, keep out of git
+backend/data.json
+
+# Vite build output
+frontend/dist/
+frontend/.vite/
+
+# Environment variables — never commit secrets
+.env
+.env.local
+.env.*.local
+
+# macOS
+.DS_Store
+
+# Editor
+.vscode/
+.idea/
+
+# Logs
+*.log
+npm-debug.log*
+
+# QA test script (optional — remove this line if you want it in the repo)
+qa-test.mjs
